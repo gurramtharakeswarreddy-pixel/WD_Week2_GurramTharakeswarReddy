@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 1 — Selectors &amp; Basics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="task1.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html" class="logo"><span>&lt;</span>CSS Week 2<span>/&gt;</span></a>
+    <ul class="task-links">
+      <li><a href="task1.html" class="active">Task 1</a></li>
+      <li><a href="task2.html">Task 2</a></li>
+      <li><a href="task3.html">Task 3</a></li>
+      <li><a href="task4.html">Task 4</a></li>
+      <li><a href="task5.html">Task 5</a></li>
+      <li><a href="task6.html">Task 6</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header container">
+    <p class="eyebrow">Task 1</p>
+    <h1>Introduction to CSS &amp; Selectors</h1>
+    <p>This page links an external stylesheet (task1.css) and demonstrates the universal selector, element selectors, class selectors, ID selectors, colors, backgrounds, font styling and text alignment.</p>
+    <span class="marks-badge">20 marks</span>
+  </header>
+
+  <main class="container">
+
+    <!-- ELEMENT SELECTORS -->
+    <section>
+      <h2>1. Element Selectors</h2>
+      <p>Every &lt;p&gt; and &lt;h2&gt; on this page is styled directly by tag name — no classes needed.</p>
+      <div class="demo-box">
+        <h3>This heading is styled by the h3 element selector</h3>
+        <p>This paragraph is styled by the p element selector.</p>
+      </div>
+    </section>
+
+    <!-- CLASS SELECTORS -->
+    <section>
+      <h2>2. Class Selectors</h2>
+      <p>The three cards below all use <code>class="highlight-card"</code> — one rule, reused everywhere.</p>
+      <div class="card-row">
+        <div class="highlight-card">Reusable</div>
+        <div class="highlight-card">Consistent</div>
+        <div class="highlight-card">Scalable</div>
+      </div>
+    </section>
+
+    <!-- ID SELECTOR -->
+    <section>
+      <h2>3. ID Selector</h2>
+      <p>The box below is targeted uniquely with <code>#unique-box</code> — IDs should only ever be used once per page.</p>
+      <div id="unique-box">I'm styled by an ID selector</div>
+    </section>
+
+    <!-- UNIVERSAL SELECTOR -->
+    <section>
+      <h2>4. Universal Selector</h2>
+      <p>The <code>*</code> selector in <code>common.css</code> resets every element's margin and padding to zero and sets <code>box-sizing: border-box</code> — that's why spacing looks consistent across this whole project.</p>
+    </section>
+
+    <!-- COLORS & BACKGROUNDS -->
+    <section>
+      <h2>5. Colors &amp; Backgrounds</h2>
+      <p>Named colors, hex codes and gradients, applied as backgrounds and text colors.</p>
+      <div class="color-row">
+        <div class="color-swatch swatch-1">#e8a33d</div>
+        <div class="color-swatch swatch-2">#3ec6b3</div>
+        <div class="color-swatch swatch-3">gradient</div>
+      </div>
+    </section>
+
+    <!-- FONT STYLING -->
+    <section>
+      <h2>6. Font Styling</h2>
+      <p class="font-serif-demo">This line uses a display font, a larger size and a wider letter-spacing.</p>
+      <p class="font-mono-demo">This line uses a monospace utility font, styled smaller and uppercase.</p>
+    </section>
+
+    <!-- TEXT ALIGNMENT -->
+    <section>
+      <h2>7. Text Alignment</h2>
+      <p class="align-left">This paragraph is left-aligned (the default).</p>
+      <p class="align-center">This paragraph is center-aligned.</p>
+      <p class="align-right">This paragraph is right-aligned.</p>
+    </section>
+
+    <div class="btn-row">
+      <a href="task2.html" class="btn btn-primary">Next: Box Model →</a>
+      <a href="index.html" class="btn btn-ghost">Back to overview</a>
+    </div>
+
+  </main>
+
+  <footer class="page-footer-nav">
+    <a href="index.html">← Overview</a>
+    <a href="task2.html">Task 2: Box Model →</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* =========================================================
+   task4.css — CSS Grid: container, rows/columns, gap,
+   item placement, multi-column layout
+   ========================================================= */
+
+.grid-cell {
+  padding: 22px;
+  text-align: center;
+  background-color: var(--bg-alt-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+/* ---- BASIC GRID ---- */
+.basic-grid {
+  display: grid;                          /* grid container */
+  grid-template-columns: repeat(4, 1fr);  /* 4 columns */
+  grid-template-rows: repeat(2, 80px);    /* 2 rows */
+  gap: 14px;                              /* grid gap */
+  margin-top: 14px;
+}
+
+/* ---- DASHBOARD ---- */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 14px;
+}
+
+.dash-card {
+  padding: 26px;
+  text-align: center;
+  background-color: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  transition: transform 0.2s ease;
+}
+.dash-card:hover { transform: translateY(-4px); }
+
+.dash-card span {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+/* ---- GALLERY WITH PLACEMENT ---- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* multi-column layout */
+  grid-auto-rows: 160px;
+  gap: 18px;
+  margin-top: 14px;
+}
+
+.gallery-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+  background-color: var(--bg-alt-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.gallery-item:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-2);
+}
+
+.gallery-item.featured {
+  grid-column: span 2;   /* item placement: span two columns */
+  grid-row: span 2;      /* item placement: span two rows */
+  background: linear-gradient(150deg, var(--bg-alt-2), #262b52);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 1rem;
+}
+
+@media (max-width: 700px) {
+  .basic-grid { grid-template-columns: repeat(2, 1fr); }
+  .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item.featured { grid-column: span 1; grid-row: span 1; }
+}

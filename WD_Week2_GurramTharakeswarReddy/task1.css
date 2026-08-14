@@ -1,0 +1,86 @@
+/* =========================================================
+   task1.css — Selectors, colors, backgrounds, fonts, alignment
+   ========================================================= */
+
+/* ---- ELEMENT SELECTORS ---- */
+h3 { color: var(--accent-2); margin-bottom: 8px; }
+p  { font-size: 1rem; }
+
+.demo-box {
+  padding: 24px;
+  background-color: var(--bg-alt);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+/* ---- CLASS SELECTOR ---- */
+.card-row { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; }
+
+.highlight-card {
+  flex: 1 1 160px;
+  padding: 24px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--text);
+  background-color: var(--bg-alt-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.highlight-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+/* ---- ID SELECTOR ---- */
+#unique-box {
+  margin-top: 14px;
+  padding: 24px;
+  text-align: center;
+  font-family: var(--font-mono);
+  color: #17131f;
+  background: linear-gradient(135deg, var(--accent), #f2c26b);
+  border-radius: var(--radius-md);
+}
+
+/* ---- COLORS & BACKGROUNDS ---- */
+.color-row { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; }
+
+.color-swatch {
+  flex: 1 1 140px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #17131f;
+  font-weight: 600;
+}
+.swatch-1 { background-color: #e8a33d; }
+.swatch-2 { background-color: #3ec6b3; }
+.swatch-3 { background: linear-gradient(135deg, #e8a33d, #3ec6b3); }
+
+/* ---- FONT STYLING ---- */
+.font-serif-demo {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 0.03em;
+  color: var(--text);
+  margin-top: 10px;
+}
+
+.font-mono-demo {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-2);
+  margin-top: 10px;
+}
+
+/* ---- TEXT ALIGNMENT ---- */
+.align-left   { text-align: left;   margin-top: 8px; }
+.align-center { text-align: center; margin-top: 8px; }
+.align-right  { text-align: right;  margin-top: 8px; }

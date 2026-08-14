@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 2 — Box Model</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="task2.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html" class="logo"><span>&lt;</span>CSS Week 2<span>/&gt;</span></a>
+    <ul class="task-links">
+      <li><a href="task1.html">Task 1</a></li>
+      <li><a href="task2.html" class="active">Task 2</a></li>
+      <li><a href="task3.html">Task 3</a></li>
+      <li><a href="task4.html">Task 4</a></li>
+      <li><a href="task5.html">Task 5</a></li>
+      <li><a href="task6.html">Task 6</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header container">
+    <p class="eyebrow">Task 2</p>
+    <h1>CSS Box Model &amp; Styling</h1>
+    <p>Every element on the web is a box. This page styles a few of them deliberately with width, height, margin, padding, border, border-radius and box-shadow.</p>
+    <span class="marks-badge">20 marks</span>
+  </header>
+
+  <main class="container">
+
+    <!-- LABELLED BOX MODEL DIAGRAM -->
+    <section>
+      <h2>1. The Box Model, layer by layer</h2>
+      <p>Margin (outside), border, padding (inside), then content — each ring below is one layer of the box model.</p>
+      <div class="box-diagram">
+        <div class="layer-margin">margin
+          <div class="layer-border">border
+            <div class="layer-padding">padding
+              <div class="layer-content">content</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WIDTH & HEIGHT -->
+    <section>
+      <h2>2. Width &amp; Height</h2>
+      <p>Fixed dimensions: a 320×140px card.</p>
+      <div class="sized-box">320 × 140</div>
+    </section>
+
+    <!-- BORDER & BORDER RADIUS -->
+    <section>
+      <h2>3. Border &amp; Border Radius</h2>
+      <div class="border-row">
+        <div class="border-demo sharp">Sharp border</div>
+        <div class="border-demo rounded">Rounded border</div>
+        <div class="border-demo pill">Pill border</div>
+      </div>
+    </section>
+
+    <!-- BOX SHADOW -->
+    <section>
+      <h2>4. Box Shadow</h2>
+      <div class="shadow-row">
+        <div class="shadow-demo shadow-soft">Soft shadow</div>
+        <div class="shadow-demo shadow-strong">Strong shadow</div>
+      </div>
+    </section>
+
+    <!-- SPACING & CONTENT ALIGNMENT -->
+    <section>
+      <h2>5. Proper Spacing &amp; Content Alignment</h2>
+      <p>Consistent margin between cards, generous padding inside each, and centered content.</p>
+      <div class="spacing-demo">
+        <div class="spaced-card">Card one</div>
+        <div class="spaced-card">Card two</div>
+        <div class="spaced-card">Card three</div>
+      </div>
+    </section>
+
+    <div class="btn-row">
+      <a href="task3.html" class="btn btn-primary">Next: Flexbox →</a>
+      <a href="task1.html" class="btn btn-ghost">← Back to Task 1</a>
+    </div>
+
+  </main>
+
+  <footer class="page-footer-nav">
+    <a href="task1.html">← Task 1</a>
+    <a href="task3.html">Task 3: Flexbox →</a>
+  </footer>
+
+</body>
+</html>

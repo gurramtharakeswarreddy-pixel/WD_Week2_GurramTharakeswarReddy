@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 6 — Mini Project: Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="task6.css">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="index.html" class="logo"><span>&lt;</span>Meera<span>/&gt;</span></a>
+    <ul class="task-links">
+      <li><a href="task1.html">Task 1</a></li>
+      <li><a href="task2.html">Task 2</a></li>
+      <li><a href="task3.html">Task 3</a></li>
+      <li><a href="task4.html">Task 4</a></li>
+      <li><a href="task5.html">Task 5</a></li>
+      <li><a href="task6.html" class="active">Task 6</a></li>
+    </ul>
+  </nav>
+
+  <p class="task6-note container">
+    <span class="eyebrow">Task 6 · Mini Project — 15 marks</span>
+    Every concept from Tasks 1–5 — selectors, box model, Flexbox and Grid layouts,
+    and responsive media queries — combined into one portfolio page.
+  </p>
+
+  <main>
+
+    <!-- HERO — Grid two-column layout -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend Developer · Chennai, India</p>
+          <h1>I build interfaces that <span class="accent">cascade</span> beautifully.</h1>
+          <p class="hero-sub">
+            I design and code clean, responsive websites — from the first
+            selector to the last breakpoint. This page is my CSS playground.
+          </p>
+          <div class="btn-row">
+            <a href="#work" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cascade-layer layer-1">background</div>
+          <div class="cascade-layer layer-2">class</div>
+          <div class="cascade-layer layer-3">inline</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT — Box Model (stat cards) -->
+    <section id="about" class="about">
+      <div class="container">
+        <p class="eyebrow center">About</p>
+        <h2 class="center">Three numbers before the résumé</h2>
+        <div class="stat-row">
+          <div class="stat-card"><span class="stat-number">3+</span><span class="stat-label">Years writing CSS</span></div>
+          <div class="stat-card"><span class="stat-number">40+</span><span class="stat-label">Responsive builds shipped</span></div>
+          <div class="stat-card"><span class="stat-number">100%</span><span class="stat-label">Mobile-friendly, always</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS — Grid -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <p class="eyebrow center">Skills</p>
+        <h2 class="center">What I reach for</h2>
+        <div class="skills-grid">
+          <div class="skill-card"><span class="skill-icon">🏷️</span><h3>Selectors</h3><p>Element, class, ID and universal selectors.</p></div>
+          <div class="skill-card"><span class="skill-icon">📦</span><h3>Box Model</h3><p>Spacing that holds a layout together.</p></div>
+          <div class="skill-card"><span class="skill-icon">↔️</span><h3>Flexbox</h3><p>One-dimensional layouts that align.</p></div>
+          <div class="skill-card"><span class="skill-icon">▦</span><h3>CSS Grid</h3><p>Two-dimensional layouts for galleries.</p></div>
+          <div class="skill-card"><span class="skill-icon">📱</span><h3>Responsive</h3><p>Media queries for every screen.</p></div>
+          <div class="skill-card"><span class="skill-icon">🎨</span><h3>Polish</h3><p>Color, type and shadow used with intent.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK — Grid gallery with featured placement -->
+    <section id="work" class="work">
+      <div class="container">
+        <p class="eyebrow center">Selected Work</p>
+        <h2 class="center">A few recent builds</h2>
+        <div class="work-grid">
+          <article class="work-card featured">
+            <div class="work-tag">Featured</div>
+            <h3>Cascade — Portfolio Framework</h3>
+            <p>A responsive personal-site starter built with semantic HTML and Grid.</p>
+          </article>
+          <article class="work-card"><h3>Orbit Dashboard</h3><p>An analytics UI using Flexbox for its card system.</p></article>
+          <article class="work-card"><h3>Northwind Café</h3><p>A restaurant landing page with a responsive menu grid.</p></article>
+          <article class="work-card"><h3>Studio Aperture</h3><p>A photography gallery with a masonry-style Grid.</p></article>
+          <article class="work-card"><h3>Ledger</h3><p>A budgeting app interface, mobile-first from the ground up.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS — Flexbox row -->
+    <section class="process">
+      <div class="container">
+        <p class="eyebrow center light">Process</p>
+        <h2 class="center light">How a page comes together</h2>
+        <div class="process-row">
+          <div class="process-step"><span class="step-number">01</span><h3>Structure</h3><p>Semantic HTML first.</p></div>
+          <div class="process-step"><span class="step-number">02</span><h3>Style</h3><p>An external stylesheet and a consistent box model.</p></div>
+          <div class="process-step"><span class="step-number">03</span><h3>Layout</h3><p>Flexbox for rows, Grid for galleries.</p></div>
+          <div class="process-step"><span class="step-number">04</span><h3>Respond</h3><p>Media queries for every device.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT — Flexbox two-column form -->
+    <section id="contact" class="contact">
+      <div class="container contact-flex">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something clean.</h2>
+          <p>Have a project in mind, or just want to talk CSS?</p>
+          <ul class="contact-list">
+            <li>meera.nair@example.com</li>
+            <li>+91 98765 43210</li>
+            <li>Chennai, Tamil Nadu, India</li>
+          </ul>
+        </div>
+        <form class="contact-form" onsubmit="return false;">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell me about your project"></textarea>
+          <button type="submit" class="btn btn-primary full-width">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer-nav">
+    <a href="task5.html">← Task 5</a>
+    <a href="index.html">Back to overview</a>
+  </footer>
+
+</body>
+</html>
